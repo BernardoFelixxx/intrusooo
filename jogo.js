@@ -486,7 +486,10 @@ porId("stats").onclick = () => {
     : "Partida aleatória\nRodadas concluídas · " + partidas.length + " de " + total + "\nAcertos · " + partidas.filter(venceu).length)
 }
 porId("help").onclick = () => mostrar("Como jogar",
-  "Escolha a palavra que foge à regra e confirme. Use as teclas de 1 a 5 e Enter.\n\nDiário · São quatro vidas para quatro rodadas de dificuldade crescente. Partidas antigas mantêm cinco vidas e três rodadas. Cada erro custa uma vida. Ao perder todas, a partida daquela data termina. Novo diário à meia-noite de Brasília. Observe os padrões de letras, ignorando acentos. Use o calendário para jogar outros dias.\n\nAleatório · Dez rodadas com três tentativas por rodada. Siga a pista de cada rodada. A próxima partida traz outro conjunto de desafios.")
+  "Quatro palavras seguem uma regra. Escolha a intrusa e confirme. Cada erro custa uma vida.\n\n" +
+  "Diário · Você tem 4 vidas para as 4 rodadas. Observe as letras e ignore os acentos.\n\n" +
+  "Aleatório · São 10 rodadas com 3 vidas em cada uma. Siga a pista da rodada.\n\n" +
+  "Teclado · Use 1 a 5 para selecionar e Enter para confirmar.")
 porId("daily").onclick = () => {
   tocar(520)
   abrirDiario(hoje())
